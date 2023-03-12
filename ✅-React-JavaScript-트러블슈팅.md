@@ -1,6 +1,6 @@
 ## **1. 데이터 개행마다 list로 바꾸기**
 
-```
+```javascript
 const arrJealousy = (resultData.jealousyDesc || "").split("\n");
  return (
     <ul>
@@ -17,7 +17,7 @@ const arrJealousy = (resultData.jealousyDesc || "").split("\n");
 
 ## **2. 특정 number만큼 반복문 사용하고 싶을 때는 숫자를 배열로 바꿔서 사용하기**
 
-```
+```javascript
 const N = 5;   // 길이 N을 5라고 가정
 let arr = new Array(N).fill(0);
 let arr2 = new Array(N).fill(0);
@@ -31,7 +31,7 @@ const jealousyHearts = resultData.jealousyGuage;
 
 ## **3. React에서 페이지 이동 시 스크롤 맨 위로 오게 하기**
 
-```
+```javascript
 useEffect(() => {
 	window.scrollTo(0, 0);
 }, []);
@@ -47,7 +47,7 @@ useEffect(() => {
 
   리스트에 고유한 id가 있는 경우에는 그대로 id 사용한다.
 
-```
+```javascript
 {Data.map((item, index) => (
         <div key={item.id}>
             {item}
@@ -63,7 +63,7 @@ useEffect(() => {
   리액트에서 key를 명시적으로 넣어주지 않으면 기본적으로 index값을 key값으로 사용한다.
   단, 아이템의 순서가 바뀔 수 있는 경우에는 index를 사용하는걸 권장하는 않는다.
 
-```
+```javascript
 {arr.map((desc, index) => (
 		<div key={index}>{desc}</div>
 ))}
