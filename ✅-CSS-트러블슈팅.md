@@ -1,6 +1,6 @@
 ## **1. 가상요소 작동 안될 때**
 
-- `content=""` 속성 추가
+- `content:""` 속성 추가
 
 - `display: inline-block` 혹은 `display: block` 속성 추가
 
