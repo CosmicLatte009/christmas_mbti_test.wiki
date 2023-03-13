@@ -13,7 +13,7 @@
 
    netlify 사이트에서 [site settings]-[Build & deploy]-[Build settings]의 [Build command] 에
 
-   `Cl=false npm run start` 입력.
+   `Cl=false npm run build` 입력.
 
    [Build command]과 [Publish directory]는 내 애플리케이션의 netlify.toml 파일 내용과 동일해야한다.
 
